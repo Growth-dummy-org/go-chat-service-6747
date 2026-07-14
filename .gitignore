@@ -1,0 +1,4 @@
+/bin/
+*.exe
+chat
+.DS_Store
